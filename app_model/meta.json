@@ -1,0 +1,11 @@
+{
+  "scenario": "2",
+  "seed": 42,
+  "fold": 1,
+  "threshold": 0.1,
+  "source": "sc2_f1_seed42.keras",
+  "test_recall": 0.849048968029138,
+  "test_f2": 0.5422309521348082,
+  "size_mb": 9.64,
+  "version": "1.0"
+}
